@@ -60,4 +60,4 @@ Available on Amazon in hardcover, paperback, and digital
 → [Visit the ConsciousAI GitHub Repository](https://github.com/BazeletDave/ConsciousAI)
 
 For collaborations or research inquiries, contact:  
-**info@grandresearch.org** Welcome to the ConsciousAI wiki!
+**grandresearchflorida@gmail.com** Welcome to the ConsciousAI wiki!
